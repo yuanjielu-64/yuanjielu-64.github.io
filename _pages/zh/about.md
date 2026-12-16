@@ -9,7 +9,9 @@ banner:
   alt: "轮式机器人、人形机器人、四足机器人和轮足机器狗在杂乱的客厅中穿行（仿真，照片级渲染）"
 ---
 
-我是乔治梅森大学（George Mason University）计算机科学专业的博士候选人，导师为 [Xuesu Xiao 教授](https://people.cs.gmu.edu/~xiao/)，隶属于 [RobotiXX 实验室](https://robotixx.cs.gmu.edu/)，同时也是 [Center for Human-AI Innovation in Society](https://chais.gmu.edu/) 的成员。我研发机器人学习与具身智能系统，用于非结构化真实环境中的导航、运动规划与控制，重点是把基于学习的规划器和策略部署到轮式、四足和人形机器人真机上。
+我是乔治梅森大学（George Mason University）计算机科学专业的博士候选人，导师为 [Xuesu Xiao 教授](https://people.cs.gmu.edu/~xiao/)，隶属于 [RobotiXX 实验室](https://robotixx.cs.gmu.edu/)，同时也是 [Center for Human-AI Innovation in Society](https://chais.gmu.edu/) 的成员。
+
+我的研究结合机器学习、机器人动力学与运动规划，解决极具挑战的环境（狭窄、崎岖、难以预测）中的导航与运动控制（locomotion）问题。我从零搭建导航框架，在足式、轮式和水下机器人上有丰富的 Sim-to-Real 真机部署经验。我熟悉集成学习、模仿学习、强化学习和基础模型。我独立提出过研究方向，带领过跨机构团队，并指导过多名学生，其中包括博士生。
 
 **求职意向：** 2027 年春季毕业，寻找具身智能 / 物理 AI、机器人学习与基础模型方向的全职 Research Scientist 和 Machine Learning Engineer 职位。
 
@@ -72,7 +74,7 @@ Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain
 
 <div class="home-media-row video-pair">
 <figure class="home-fig"><video class="home-visual" width="330" muted loop playsinline preload="none" data-autoplay poster="/images/nba_outdoor_steps_poster.jpg" aria-label="真实四足机器人在林间小道上爬铺满落叶的木台阶，2 倍速"><source src="/images/nba_outdoor_steps.mp4" type="video/mp4"></video></figure>
-<figure class="home-fig"><video class="home-visual" width="330" muted loop playsinline preload="none" data-follow poster="/images/nba_outdoor_steps_route_poster.jpg" aria-label="同一次运行的机器人记录数据（rosbag）回放：激光点云、机器人与规划路径，2 倍速"><source src="/images/nba_outdoor_steps_route.mp4" type="video/mp4"></video></figure>
+<figure class="home-fig"><video class="home-visual" width="330" muted loop playsinline preload="none" data-follow poster="/images/nba_outdoor_steps_route_v2_poster.jpg" aria-label="同一次运行的机器人记录数据（rosbag）回放：激光点云、机器人与规划路径，2 倍速"><source src="/images/nba_outdoor_steps_route_v2.mp4" type="video/mp4"></video></figure>
 </div>
 <div class="home-media-row">
 <video class="home-visual" width="330" muted loop playsinline preload="none" data-autoplay poster="/images/nba_ue_maze_poster.jpg" aria-label="Unitree Go2 穿过林边的砖墙迷宫"><source src="/images/nba_ue_maze.mp4" type="video/mp4"></video>

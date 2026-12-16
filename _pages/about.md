@@ -11,7 +11,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a Computer Science PhD candidate at George Mason University, advised by [Prof. Xuesu Xiao](https://people.cs.gmu.edu/~xiao/) in the [RobotiXX Lab](https://robotixx.cs.gmu.edu/) and affiliated with the [Center for Human-AI Innovation in Society](https://chais.gmu.edu/). I build robot learning and embodied AI systems for navigation, motion planning, and control in unstructured real-world environments—focusing on deploying learning-based planners and policies on physical wheeled, quadruped, and humanoid robots.
+I am a Computer Science PhD candidate at George Mason University, advised by [Prof. Xuesu Xiao](https://people.cs.gmu.edu/~xiao/) in the [RobotiXX Lab](https://robotixx.cs.gmu.edu/) and affiliated with the [Center for Human-AI Innovation in Society](https://chais.gmu.edu/).
+
+My research bridges machine learning, robot dynamics, and motion planning for navigation and locomotion in extremely challenging environments (constrained, rough, unpredictable). I build navigation frameworks from scratch, with extensive hands-on sim-to-real deployment experience on legged, wheeled, and underwater robots. I am skilled in ensemble methods, imitation and reinforcement learning, and foundation models. I have independently proposed research directions, led cross-institution teams, and mentored multiple students, including PhD students.
 
 **Job Market:** Graduating in Spring 2027. Open to full-time Research Scientist and Machine Learning Engineer roles in embodied/physical AI, robot learning, and foundation models.
 
@@ -71,7 +73,7 @@ I am a Computer Science PhD candidate at George Mason University, advised by [Pr
 
 <div class="home-media-row video-pair">
 <figure class="home-fig"><video class="home-visual" width="330" muted loop playsinline preload="none" data-autoplay poster="/images/nba_outdoor_steps_poster.jpg" aria-label="Real quadruped robot climbing timber steps covered in leaves on a forest trail, 2x speed"><source src="/images/nba_outdoor_steps.mp4" type="video/mp4"></video></figure>
-<figure class="home-fig"><video class="home-visual" width="330" muted loop playsinline preload="none" data-follow poster="/images/nba_outdoor_steps_route_poster.jpg" aria-label="Replay of the same run from the robot's recorded data (rosbag): lidar point cloud, robot and planned path, 2x speed"><source src="/images/nba_outdoor_steps_route.mp4" type="video/mp4"></video></figure>
+<figure class="home-fig"><video class="home-visual" width="330" muted loop playsinline preload="none" data-follow poster="/images/nba_outdoor_steps_route_v2_poster.jpg" aria-label="Replay of the same run from the robot's recorded data (rosbag): lidar point cloud, robot and planned path, 2x speed"><source src="/images/nba_outdoor_steps_route_v2.mp4" type="video/mp4"></video></figure>
 </div>
 <div class="home-media-row">
 <video class="home-visual" width="330" muted loop playsinline preload="none" data-autoplay poster="/images/nba_ue_maze_poster.jpg" aria-label="Unitree Go2 walking through a brick-wall maze beside a forest"><source src="/images/nba_ue_maze.mp4" type="video/mp4"></video>
