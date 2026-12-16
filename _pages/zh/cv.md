@@ -77,7 +77,7 @@ banner:
 技能
 ======
 * **编程语言：** C++, Python, Java
-* **AI 与机器人学习：** PyTorch、强化学习（PPO、TD3）、基础模型（LLM / VLM / VLA）、世界模型
+* **AI 与机器人学习：** PyTorch、强化学习（PPO、TD3）、LLM/VLM 微调、动作条件世界模型
 * **机器人与仿真：** ROS / ROS 2, MuJoCo, mjlab (MuJoCo Warp), Isaac Sim / Isaac Gym / Isaac Lab, Newton, Gazebo
 * **系统与工具：** Linux (Ubuntu), Docker, Singularity/Apptainer, HPC (Slurm), Git
 

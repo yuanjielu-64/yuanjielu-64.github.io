@@ -76,7 +76,7 @@ Selected Publications
 Skills
 ======
 * **Programming:** C++, Python, Java
-* **AI & Robot Learning:** PyTorch, Reinforcement Learning (PPO, TD3), Foundation Models (LLMs / VLMs / VLAs), World Models
+* **AI & Robot Learning:** PyTorch, reinforcement learning (PPO, TD3), LLM/VLM fine-tuning, action-conditioned world models
 * **Robotics & Simulation:** ROS / ROS 2, MuJoCo, mjlab (MuJoCo Warp), Isaac Sim / Isaac Gym / Isaac Lab, Newton, Gazebo
 * **Systems & Infrastructure:** Linux (Ubuntu), Docker, Singularity/Apptainer, HPC (Slurm), Git
 
