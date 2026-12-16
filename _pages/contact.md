@@ -3,6 +3,10 @@ layout: archive
 title: "Contact"
 permalink: /contact/
 author_profile: true
+banner:
+  image: /images/banner_contact_6x1_v2.jpg
+  title: true
+  alt: "A Unitree Go2 walking past crates and walls (simulation, from the interactive demo)"
 ---
 
 You can reach me via:

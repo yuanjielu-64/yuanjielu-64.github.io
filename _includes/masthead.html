@@ -1,13 +1,33 @@
 {% include base_path %}
 
+{% comment %}
+  Language of this page, and the address of the same page in the other language.
+  A Chinese page lives at /zh/<english address>; a page with no counterpart links to the other language's home.
+{% endcomment %}
+{% if page.lang == "zh" %}
+  {% assign nav_links = site.data.navigation.main_zh %}
+  {% assign nav_home = "/zh/" %}
+  {% assign nav_title = site.title_zh | default: site.title %}
+  {% assign alt_url = page.url | remove_first: "/zh" %}
+  {% assign alt_home = "/" %}
+{% else %}
+  {% assign nav_links = site.data.navigation.main %}
+  {% assign nav_home = "/" %}
+  {% assign nav_title = site.title %}
+  {% assign alt_url = page.url | prepend: "/zh" %}
+  {% assign alt_home = "/zh/" %}
+{% endif %}
+{% assign alt_page = site.pages | where: "url", alt_url | first %}
+{% unless alt_page %}{% assign alt_url = alt_home %}{% endunless %}
+
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
+          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}{{ nav_home }}">{{ nav_title }}</a></li>
+          {% for link in nav_links %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
             {% else %}
@@ -21,6 +41,15 @@
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        {% if page.lang == "zh" %}
+          <a href="{{ alt_url | relative_url }}" lang="en" hreflang="en">EN</a>
+          <span class="lang-switch__current" aria-current="true">中文</span>
+        {% else %}
+          <span class="lang-switch__current" aria-current="true">EN</span>
+          <a href="{{ alt_url | relative_url }}" lang="zh-CN" hreflang="zh-CN">中文</a>
+        {% endif %}
+      </div>
     </div>
   </div>
 </div>

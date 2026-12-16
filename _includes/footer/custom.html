@@ -1,19 +1,60 @@
 <!-- start custom footer snippets -->
 
-<a href="/sitemap/">Sitemap</a>
-
+{% comment %}
+  MathJax, Plotly and Mermaid load only on pages that ask for them in their front matter
+  (`math: true`, `plotly: true`, `mermaid: true`); together they are several MB per page view.
+{% endcomment %}
+{% if page.math %}
 <!-- Support for MatJax -->
 <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script"></script>
+{% endif %}
 
+{% if page.plotly %}
 <!-- Support for Plotly -->
 <script defer src='https://cdnjs.cloudflare.com/ajax/libs/plotly.js/3.0.1/plotly.min.js'></script>
+{% endif %}
 
+{% if page.mermaid %}
 <!-- Support for Mermaid -->
 <script type="module">
     import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
     mermaid.initialize({startOnLoad:true, theme:'default'});
     await mermaid.run({querySelector:'code.language-mermaid'});
+</script>
+{% endif %}
+
+<!-- Clips marked data-autoplay start when they scroll into view and pause when they leave,
+     so a visitor only downloads the clips they actually look at. -->
+<script>
+(function () {
+  var clips = document.querySelectorAll('video[data-autoplay]');
+  if (!clips.length) { return; }
+  function start(v) { v.muted = true; var p = v.play(); if (p && p.catch) { p.catch(function () {}); } }
+  if (!('IntersectionObserver' in window)) { clips.forEach(start); return; }
+  var watcher = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { start(e.target); } else { e.target.pause(); } });
+  }, { rootMargin: '200px 0px' });
+  clips.forEach(function (v) { watcher.observe(v); });
+})();
+</script>
+
+<!-- Paired clips: a camera clip (data-autoplay) and, beside it, the replay of the same run (data-follow).
+     The replay keeps the camera clip's clock, so both start, pause and loop together. -->
+<script>
+(function () {
+  document.querySelectorAll('.video-pair').forEach(function (pair) {
+    var lead = pair.querySelector('video[data-autoplay]');
+    var follow = pair.querySelector('video[data-follow]');
+    if (!lead || !follow) { return; }
+    follow.muted = true;
+    function sync() { if (Math.abs(follow.currentTime - lead.currentTime) > 0.2) { follow.currentTime = lead.currentTime; } }
+    lead.addEventListener('play', function () { sync(); var p = follow.play(); if (p && p.catch) { p.catch(function () {}); } });
+    lead.addEventListener('pause', function () { follow.pause(); });
+    lead.addEventListener('seeked', sync);
+    lead.addEventListener('timeupdate', sync);
+  });
+})();
 </script>
 
 <!-- end custom footer snippets -->

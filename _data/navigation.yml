@@ -15,7 +15,7 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Projects"
+  - title: "Portfolio"
     url: /projects/
 
   - title: "CV"
@@ -25,4 +25,25 @@ main:
     url: /mentor/  
   
   - title: "Contact"
-    url: /contact/    
+    url: /contact/
+
+# Header links of the Chinese pages (pages with `lang: zh`), same order as `main`.
+main_zh:
+
+  - title: "研究方向"
+    url: /zh/research/
+
+  - title: "论文发表"
+    url: /zh/publications/
+
+  - title: "作品集"
+    url: /zh/projects/
+
+  - title: "简历"
+    url: /zh/cv/
+
+  - title: "导师与学生"
+    url: /zh/mentor/
+
+  - title: "联系方式"
+    url: /zh/contact/

@@ -1,0 +1,9 @@
+# Default banner for pages without their own `banner:` front matter (used by _includes/home-banner.html).
+en:
+  image: /images/home_banner_6x1.jpg
+  tagline: "Embodied / Physical AI · Robot Learning · Robot Navigation"
+  alt: "A wheeled robot, a humanoid, a quadruped and a wheel-legged quadruped moving through a cluttered living room (simulation, photo-real rendering)"
+zh:
+  image: /images/home_banner_6x1.jpg
+  tagline: "具身智能 / 物理 AI · 机器人学习 · 机器人导航"
+  alt: "轮式机器人、人形机器人、四足机器人和轮足机器狗在杂乱的客厅中穿行（仿真，照片级渲染）"

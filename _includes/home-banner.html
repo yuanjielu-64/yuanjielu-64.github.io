@@ -1,0 +1,15 @@
+{% comment %}
+  Wide picture under the header, with the name and a tagline on its left.
+  Set in a page's front matter:  banner: { image: /images/x.jpg, tagline: "...", alt: "..." }
+  Pages without one (the header-menu pages) use _data/banner.yml, by language.
+{% endcomment %}
+{% assign b = page.banner %}
+{% unless b %}{% if page.lang == "zh" %}{% assign b = site.data.banner.zh %}{% else %}{% assign b = site.data.banner.en %}{% endif %}{% endunless %}
+{% comment %} `tone: light`: a pale picture; the title turns dark and the left shade turns white. {% endcomment %}
+{% comment %} `title: true` (header-menu pages): the banner carries the page title as the page's h1 instead of the name. {% endcomment %}
+<div class="home-banner{% if b.title %} home-banner--page{% endif %}{% if b.tone == "light" %} home-banner--light{% endif %}" role="img" aria-label="{{ b.alt | escape }}" style="background-image: url('{{ b.image | relative_url }}');{% if b.position %} background-position: {{ b.position }};{% endif %}">
+  <div class="home-banner__inner">
+    {% if b.title %}<h1 class="home-banner__name">{{ b.heading | default: page.title }}</h1>{% else %}<p class="home-banner__name">{{ b.name | default: site.author.name }}</p>{% endif %}
+    {% if b.tagline %}<p class="home-banner__tagline">{{ b.tagline }}</p>{% endif %}
+  </div>
+</div>

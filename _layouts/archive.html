@@ -12,12 +12,16 @@ layout: default
   {% endunless %}
 {% endif %}
 
+{% comment %} A Chinese page at /zh/<address> gets the same styling classes as its English page. {% endcomment %}
+{% assign page_key = page.url %}
+{% if page.lang == "zh" %}{% assign page_key = page.url | remove_first: "/zh" %}{% endif %}
 {% assign navigation_pages = "/research/|/publications/|/projects/|/cv/|/mentor/|/contact/" | split: "|" %}
-<div id="main"{% if navigation_pages contains page.url %} class="navigation-main"{% endif %} role="main">
+{% if navigation_pages contains page_key %}{% include home-banner.html %}{% endif %}
+<div id="main"{% if navigation_pages contains page_key %} class="navigation-main"{% endif %} role="main">
   {% include sidebar.html %}
 
-  <div class="archive{% if page.url == "/cv/" %} archive--cv{% elsif page.url == "/mentor/" %} archive--mentor{% elsif page.url == "/contact/" %} archive--contact{% endif %}">
-    {% unless page.header.overlay_color or page.header.overlay_image %}
+  <div class="archive{% if page_key == "/cv/" %} archive--cv{% elsif page_key == "/mentor/" %} archive--mentor{% elsif page_key == "/contact/" %} archive--contact{% endif %}">
+    {% unless page.header.overlay_color or page.header.overlay_image or page.banner.title %}
       <h1 class="page__title">{{ page.title }}</h1>
     {% endunless %}
     {{ content }}

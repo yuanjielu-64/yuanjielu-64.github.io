@@ -3,7 +3,16 @@ layout: archive
 title: "Mentors & Mentees"
 permalink: /mentor/
 author_profile: true
+banner:
+  image: /images/banner_mentor_6x1.jpg
+  title: true
+  alt: "A Unitree Go2 walking through the rock-garden test course in the lab, seen from a drone (real robot)"
+  position: "56% 50%"
 ---
+
+## 🤝 Research Collaborations
+
+I am advised by [Prof. Xuesu Xiao](https://people.cs.gmu.edu/~xiao/) at George Mason University. During my M.S., I worked with [Prof. Amarda Shehu](https://cs.gmu.edu/~ashehu/) and [Prof. David Lattanzi](https://volgenau.gmu.edu/profiles/dlattanz) on anomaly and traffic flow forecasting. My PhD research began with learning-augmented motion planning with [Prof. Erion Plaku](https://erionplaku.github.io/), followed by robot dynamics and adaptive control with [Prof. Nick Hawes](https://www.robots.ox.ac.uk/~nickh/) (University of Oxford) and quadruped navigation with [Prof. Tinoosh Mohsenin](https://eehpc.ece.jhu.edu/tinoosh-mohsenin/) (Johns Hopkins University). More recently, I have worked on LLM/VLM-driven navigation with [Prof. Xiaomin Lin](https://xiaominlin.github.io/) (University of South Florida) and [Prof. Chengzhi Mao](https://chengzhi-mao.github.io/) (Rutgers University), and on rough-terrain quadruped navigation with [Dr. Dongqi Han](https://www.microsoft.com/en-us/research/people/dongqihan/) and [Dr. Dongsheng Li](https://www.microsoft.com/en-us/research/people/dongsli/) (Microsoft Research Asia).
 
 ## 👨‍🏫 Mentors & Collaborators
 
@@ -18,6 +27,7 @@ author_profile: true
     <div class="student-info">
       <strong>Xuesu Xiao</strong><br>
       Assistant Professor, George Mason University<br>
+      <span class="mentor-bg">Postdoc, UT Austin <span class="nw">(Peter Stone)</span></span>
     </div>
   </div>
 
@@ -27,6 +37,7 @@ author_profile: true
     <div class="student-info">
       <strong>Chengzhi Mao</strong><br>
       Assistant Professor, Rutgers University<br>
+      <span class="mentor-bg">PhD, Columbia <span class="nw">(Carl Vondrick)</span></span>
     </div>
   </div>
 
@@ -36,6 +47,7 @@ author_profile: true
     <div class="student-info">
       <strong>Xiaomin Lin</strong><br>
       Assistant Professor, University of South Florida <br>
+      <span class="mentor-bg">PhD, Maryland <span class="nw">(Yiannis Aloimonos)</span></span>
     </div>
   </div>
 
@@ -45,6 +57,7 @@ author_profile: true
     <div class="student-info">
       <strong>Zhenyu Yang</strong><br>
       Chief Researcher, OPPO Xiaobu Assistant<br>
+      <span class="mentor-bg">Formerly taught at NUDT and East China Normal University</span>
     </div>
   </div>
 
@@ -54,6 +67,7 @@ author_profile: true
     <div class="student-info">
       <strong>Tinoosh Mohsenin</strong><br>
       Professor, Johns Hopkins University<br>
+      <span class="mentor-bg">PhD, UC Davis <span class="nw">(Bevan Baas)</span></span>
     </div>
   </div>
 
@@ -63,6 +77,7 @@ author_profile: true
     <div class="student-info">
       <strong>Nick Hawes</strong><br>
       Professor, University of Oxford<br>
+      <span class="mentor-bg">PhD, Birmingham <span class="nw">(Aaron Sloman)</span></span>
     </div>
   </div>
 
@@ -71,7 +86,8 @@ author_profile: true
     <a class="mentor-portrait" href="https://erionplaku.github.io/" aria-label="Erion Plaku webpage"><img src="/images/erion_plaku.png" alt="Erion Plaku photo"></a>
     <div class="student-info">
       <strong>Erion Plaku</strong><br>
-      <span style="display:block;font-size:14px;line-height:1.25;">Senior Advisor for Artificial Intelligence (CISE)<br>U.S. National Science Foundation (NSF)</span>
+      U.S. National Science Foundation (NSF)<br>
+      <span class="mentor-bg">PhD, Rice <span class="nw">(Lydia Kavraki)</span></span>
     </div>
   </div>
 
@@ -81,6 +97,7 @@ author_profile: true
     <div class="student-info">
       <strong>David Lattanzi</strong><br>
       Professor, George Mason University<br>
+      <span class="mentor-bg">PhD, University of Washington <span class="nw">(Gregory Miller)</span></span>
     </div>
   </div>
 
@@ -90,6 +107,7 @@ author_profile: true
     <div class="student-info">
       <strong>Amarda Shehu</strong><br>
       Professor, George Mason University<br>
+      <span class="mentor-bg">PhD, Rice <span class="nw">(Lydia Kavraki)</span></span>
     </div>
   </div>
 
@@ -141,6 +159,15 @@ author_profile: true
     </div>
   </div>
 
+  <!-- ===== Coco (Mingshan) Dai ===== -->
+  <div class="student-card">
+    <img src="/images/coco_dai.jpg" alt="Coco (Mingshan) Dai photo">
+    <div class="student-info">
+      <strong>Coco (Mingshan) Dai</strong><br>
+      B.F.A., New York University<br>
+    </div>
+  </div>
+
 
 
 <style>
@@ -156,7 +183,7 @@ author_profile: true
 /* ===== Card Container ===== */
 .student-card {
   width: 240px;             /* 固定宽度 */
-  height: 340px;            /* 固定总高度 */
+  min-height: 340px;        /* 固定总高度; grows when a mentor card carries background lines */
   background: #ffffff;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
@@ -195,6 +222,14 @@ author_profile: true
   font-size: 1.02rem;
   color: #000;
 }
+.student-info .mentor-bg {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.8rem;
+  line-height: 1.3;
+  color: #666;
+}
+.student-info .mentor-bg .nw { white-space: nowrap; }
 .student-info em {
   font-style: normal;
   color: #555;

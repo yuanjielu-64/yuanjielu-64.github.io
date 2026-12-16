@@ -9,10 +9,12 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Yuanjie Lu's Personal Website"
+title                    : "Lu's Personal Website"
+title_zh                 : "Yuanjie Lu 的个人主页" # Site title on the Chinese pages (pages with `lang: zh`)
 title_separator          : "-"
 name                     : &name "Yuanjie Lu"
-description              : &description "personal description"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Yuanjie Lu, PhD candidate at George Mason University: embodied / physical AI and robot learning, with world models, foundation models and reinforcement learning for robot navigation." # Search-result and link-preview text unless a page sets its own
+description_zh           : "Yuanjie Lu，乔治梅森大学计算机科学博士候选人，研究具身智能 / 物理 AI 与机器人学习：世界模型、基础模型与强化学习在机器人导航中的应用。" # Same, for the Chinese pages
 url                      : https://yuanjielu-64.github.io/ # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -31,6 +33,11 @@ author:
   uri              : # URL
   email_label      : "Email: ylu22@gmu.edu"
   email            : "ylu22@gmu.edu"
+  # Sidebar text on the Chinese pages; an empty value falls back to the English one above.
+  name_zh          : # Name in Chinese characters
+  bio_zh           : "乔治梅森大学博士候选人"
+  location_zh      : "美国弗吉尼亚州维也纳"
+  email_label_zh   : "邮箱：ylu22@gmu.edu"
   cv: "/files/Yuanjie_Lu.pdf"
   
   # Academic websites
@@ -190,6 +197,26 @@ exclude:
   - README
   - tmp
   - vendor
+  # Sample content that came with the academicpages template; kept in the repo but not published.
+  - _posts
+  - _drafts
+  - talkmap
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv-json.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - files/paper*.pdf
+  - files/slides*.pdf
+  - files/bibtex1.bib
 keep_files:
   - .git
   - .svn

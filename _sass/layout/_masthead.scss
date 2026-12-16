@@ -45,6 +45,14 @@
 }
 
 .masthead__menu {
+  display: flex;
+  align-items: center;
+
+  /* The nav gives up width to the language switch; links that no longer fit move into the menu button. */
+  .greedy-nav {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
 
   ul {
     margin: 0;
@@ -63,5 +71,70 @@
   &--lg {
     padding-right: 2em;
     font-weight: 700;
+  }
+}
+
+/* Language switch at the right end of the masthead.
+   Narrow screens show only the language to switch to; wide screens show both, with the current one filled. */
+.lang-switch {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  margin-left: 1rem;
+  border: 1px solid var(--global-masthead-link-color);
+  border-radius: $border-radius;
+  font-size: 0.8em;
+  line-height: 1;
+  white-space: nowrap;
+
+  a,
+  &__current {
+    padding: 0.45em 0.7em;
+  }
+
+  a {
+    display: block;
+    color: var(--global-masthead-link-color);
+
+    &:hover {
+      background: var(--global-border-color);
+    }
+  }
+
+  &__current {
+    display: none;
+    background: var(--global-masthead-link-color);
+    color: var(--global-bg-color);
+    font-weight: 700;
+
+    @include breakpoint($x-large) {
+      display: block;
+    }
+  }
+}
+
+/* Phones: every link is already inside the menu button, so tighten the spacing around the title,
+   the theme icon and the switch. The title then stays on one line down to a 360px-wide screen,
+   the same as without the switch. The title keeps 45px after it, the width of the menu button. */
+@media (max-width: 480px) {
+  .lang-switch {
+    margin-left: 0.375rem;
+
+    a {
+      padding: 0.45em 0.55em;
+    }
+  }
+
+  .masthead__menu .masthead__menu-item--lg {
+    padding-right: 0;
+
+    a {
+      margin-right: 0.5rem;
+    }
+  }
+
+  .masthead__menu #theme-toggle a {
+    margin-left: 0.75rem;
   }
 }
