@@ -120,6 +120,8 @@
   margin-top: 1.2rem;
   margin-bottom: 0.5rem;
 }
+/* Keep linked section titles below the fixed masthead. */
+.navigation-main .archive > h3[id] { scroll-margin-top: 90px; }
 .home-main .page__content > p,
 .navigation-main .archive > p { margin-bottom: 0.9rem; }
 .home-main .page__content > hr,
