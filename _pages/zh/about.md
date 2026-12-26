@@ -11,7 +11,7 @@ banner:
 
 我是乔治梅森大学（George Mason University）计算机科学专业的博士候选人，导师为 [Xuesu Xiao 教授](https://people.cs.gmu.edu/~xiao/)，隶属于 [RobotiXX 实验室](https://robotixx.cs.gmu.edu/)，同时也是 [Center for Human-AI Innovation in Society](https://chais.gmu.edu/) 的成员。
 
-我的研究结合机器学习、机器人动力学与运动规划，解决极具挑战的环境（狭窄、崎岖、难以预测）中的导航与运动控制（locomotion）问题。我从零搭建导航框架，在足式、轮式和水下机器人上有丰富的 Sim-to-Real 真机部署经验。我熟悉集成学习、模仿学习、强化学习和基础模型。我独立提出过研究方向，带领过跨机构团队，并指导过多名学生，其中包括博士生。
+我的研究结合机器人学习、机器人动力学与运动规划控制，解决狭窄、崎岖、难以预测的环境中的导航与运动控制（locomotion）问题。我为四足、人形和轮式机器人从零搭建自主导航系统，具有 Sim-to-Real 真机部署经验。我的研究涉及强化学习、模仿学习、动力学建模（世界模型）和多模态基础模型（VLM/VLA）。我独立提出过研究方向，带领过跨机构团队，并指导过多名学生，其中包括博士生。
 
 **求职意向：** 2027 年春季毕业，寻找具身智能 / 物理 AI、机器人学习与基础模型方向的全职 Research Scientist 和 Machine Learning Engineer 职位。
 

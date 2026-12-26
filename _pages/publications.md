@@ -121,8 +121,8 @@ banner:
         <div class="pub-info">
           <strong>APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model</strong><br>
           <em class="meta"><strong>Y. Lu</strong>, B. Wang, Z. Wu, Y. Li, X. Lin, C. Mao, X. Xiao — IROS 2026</em>
-          <span>A VLA model predicts planner parameters instead of actions.</span>
-          <span class="pub-links"><a href="https://arxiv.org/abs/2603.08862" target="_blank">paper</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/applv.mp4" target="_blank">video</a></span>
+          <span>A VLA model predicts planner parameters instead of actions, improving the navigation score by 11–15% over the strongest baselines in 300 unseen BARN environments.</span>
+          <span class="pub-links"><a href="https://arxiv.org/abs/2603.08862" target="_blank">paper</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/applv.mp4" target="_blank">video</a> · <a href="https://github.com/yuanjielu-64/appvlm" target="_blank">code</a></span>
         </div>
       </div>
 
@@ -136,7 +136,7 @@ banner:
         <div class="pub-info">
           <strong>CORAL: COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring</strong><br>
           <em class="meta">Z. Wu, <strong>Y. Lu</strong>, X. Xiao, X. Lin — IROS 2026</em>
-          <span>Decouples high-level semantic reasoning from low-level reactive control.</span>
+          <span>Decouples high-level semantic reasoning from low-level reactive control, with 57% fewer VLM calls than the previous state of the art.</span>
           <span class="pub-links"><a href="https://arxiv.org/abs/2603.14786" target="_blank">paper</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/coral.mp4" target="_blank">video</a></span>
         </div>
       </div>
@@ -151,7 +151,7 @@ banner:
         <div class="pub-info">
           <strong>Adaptive Dynamics Planning for Robot Navigation</strong><br>
           <em class="meta"><strong>Y. Lu</strong>, M. Mao, T. Xu, L. Wang, X. Lin, X. Xiao — ICRA 2026</em>
-          <span>Adaptive dynamics modeling for learning-based local planners in constrained spaces.</span>
+          <span>Adapts dynamics fidelity online with reinforcement learning, raising success from 79.6% to 95.8% in the 50 hardest BARN test environments.</span>
           <span class="pub-links"><a href="https://arxiv.org/pdf/2510.05330" target="_blank">paper</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/adp.mp4" target="_blank">video</a></span>
         </div>
       </div>
@@ -181,8 +181,8 @@ banner:
         <div class="pub-info">
           <strong>Decremental Dynamics Planning for Robot Navigation</strong><br>
           <em class="meta"><strong>Y. Lu</strong>, T. Xu, L. Wang, N. Hawes, X. Xiao — IROS 2025</em>
-          <span>Hierarchical dynamic reconfiguration enabling real-time replanning.</span>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2503.20521" target="_blank">paper</a> · <a href="https://www.youtube.com/watch?si=_PQy7Wp0XZbcXzjr&v=Iay-VswWvMM&feature=youtu.be" target="_blank">video</a></span>
+          <span>Uses dynamics throughout planning and lowers their fidelity along the horizon for real-time replanning; 2nd place in the ICRA 2025 BARN Challenge.</span>
+          <span class="pub-links"><a href="https://arxiv.org/pdf/2503.20521" target="_blank">paper</a> · <a href="https://www.youtube.com/watch?si=_PQy7Wp0XZbcXzjr&v=Iay-VswWvMM&feature=youtu.be" target="_blank">video</a> · <a href="https://github.com/yuanjielu-64/barn_challenge_lu" target="_blank">code</a></span>
         </div>
       </div>
 
