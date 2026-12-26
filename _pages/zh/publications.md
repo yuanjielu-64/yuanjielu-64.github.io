@@ -122,8 +122,8 @@ banner:
         <div class="pub-info">
           <strong>APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model</strong><br>
           <em class="meta"><strong>Y. Lu</strong>, B. Wang, Z. Wu, Y. Li, X. Lin, C. Mao, X. Xiao — IROS 2026</em>
-          <span>用 VLA 模型预测规划器参数，而不是直接输出动作。</span>
-          <span class="pub-links"><a href="https://arxiv.org/abs/2603.08862" target="_blank">论文</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/applv.mp4" target="_blank">视频</a></span>
+          <span>用 VLA 模型预测规划器参数，而不是直接输出动作；在 300 个未见 BARN 环境中，导航得分较最强基线提升 11–15%。</span>
+          <span class="pub-links"><a href="https://arxiv.org/abs/2603.08862" target="_blank">论文</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/applv.mp4" target="_blank">视频</a> · <a href="https://github.com/yuanjielu-64/appvlm" target="_blank">代码</a></span>
         </div>
       </div>
 
@@ -137,7 +137,7 @@ banner:
         <div class="pub-info">
           <strong>CORAL: COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring</strong><br>
           <em class="meta">Z. Wu, <strong>Y. Lu</strong>, X. Xiao, X. Lin — IROS 2026</em>
-          <span>将高层语义推理与底层反应式控制解耦。</span>
+          <span>将高层语义推理与底层反应式控制解耦，VLM 调用次数较此前最优方法减少 57%。</span>
           <span class="pub-links"><a href="https://arxiv.org/abs/2603.14786" target="_blank">论文</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/coral.mp4" target="_blank">视频</a></span>
         </div>
       </div>
@@ -152,7 +152,7 @@ banner:
         <div class="pub-info">
           <strong>Adaptive Dynamics Planning for Robot Navigation</strong><br>
           <em class="meta"><strong>Y. Lu</strong>, M. Mao, T. Xu, L. Wang, X. Lin, X. Xiao — ICRA 2026</em>
-          <span>自适应动力学建模结合学习式局部规划器，用于受限环境导航。</span>
+          <span>用强化学习在线调节动力学精度；在 50 个最难的 BARN 测试环境中，成功率由 79.6% 提升至 95.8%。</span>
           <span class="pub-links"><a href="https://arxiv.org/pdf/2510.05330" target="_blank">论文</a> · <a href="https://people.cs.gmu.edu/~xiao/xuesu_website_files/adp.mp4" target="_blank">视频</a></span>
         </div>
       </div>
@@ -182,8 +182,8 @@ banner:
         <div class="pub-info">
           <strong>Decremental Dynamics Planning for Robot Navigation</strong><br>
           <em class="meta"><strong>Y. Lu</strong>, T. Xu, L. Wang, N. Hawes, X. Xiao — IROS 2025</em>
-          <span>分层的动态重构，实现实时重规划。</span>
-          <span class="pub-links"><a href="https://arxiv.org/pdf/2503.20521" target="_blank">论文</a> · <a href="https://www.youtube.com/watch?si=_PQy7Wp0XZbcXzjr&v=Iay-VswWvMM&feature=youtu.be" target="_blank">视频</a></span>
+          <span>规划全程考虑动力学，并沿规划时域逐步降低精度以实现实时重规划；获 ICRA 2025 BARN Challenge 第二名。</span>
+          <span class="pub-links"><a href="https://arxiv.org/pdf/2503.20521" target="_blank">论文</a> · <a href="https://www.youtube.com/watch?si=_PQy7Wp0XZbcXzjr&v=Iay-VswWvMM&feature=youtu.be" target="_blank">视频</a> · <a href="https://github.com/yuanjielu-64/barn_challenge_lu" target="_blank">代码</a></span>
         </div>
       </div>
 

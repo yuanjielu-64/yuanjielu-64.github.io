@@ -29,7 +29,8 @@ Research & Work Experience
 * **Research Intern & Ongoing Collaborator**, May 2026 – Present
   * Microsoft Research Asia (internship: May – Aug 2026)
   * Mentors: [Dongsheng Li](https://www.microsoft.com/en-us/research/people/dongsli/) and [Dongqi Han](https://www.microsoft.com/en-us/research/people/dongqihan/)
-  * Quadruped navigation on rough terrain, planning with learned models of pre-trained locomotion policies
+  * Internship: built a C++ / ROS 2 navigation framework from scratch and deployed it on a Unitree Go2 in highly constrained environments, with a unified interface between motion planners and RL locomotion policies
+  * Ongoing: quadruped navigation on rough terrain, planning with learned models of pre-trained locomotion policies (submitted to RSS 2027)
 
 * **Research Collaborator**, Jan 2026 – Present
   * Rutgers University
@@ -39,17 +40,22 @@ Research & Work Experience
 * **Research Collaborator**, Oct 2025 – Present
   * University of South Florida
   * Collaborator: [Xiaomin Lin](https://xiaominlin.github.io/)
-  * LLM/VLM-driven navigation for ground and underwater robots, including CORAL (IROS 2026) and CAVE-NAV (OCEANS 2026)
+  * LLM/VLM-driven navigation for ground and underwater robots: proposed the topic and designed the low-level navigation framework for CORAL (IROS 2026) and CAVE-NAV (OCEANS 2026)
 
 * **Research Engineer Intern**, May 2025 – Aug 2025
   * Johns Hopkins University, Baltimore, MD
   * Mentor: [Tinoosh Mohsenin](https://eehpc.ece.jhu.edu/tinoosh-mohsenin/)
-  * Autonomy stack for the Unitree Go2: 2D/3D navigation, exploration, and RL-trained locomotion
+  * Led a team of three to integrate a self-developed DDP planner with CMU's open-source navigation stack through a ROS 1/2 bridge, for autonomous exploration on the Unitree Go2
+  * Trained RL locomotion policies in Isaac Lab and transferred them to the real robot
 
 * **Visiting Researcher (Remote)**, Nov 2024 – May 2025
   * University of Oxford
   * Collaborator: [Nick Hawes](https://www.robots.ox.ac.uk/~nickh/)
   * Robot dynamics and adaptive control for high-speed ground navigation (DDP, IROS 2025)
+
+* **Digital Innovation Summer Experiential Fellow (Remote)**, May 2024 – Aug 2024
+  * Unitree Robotics × RobotiXX Lab, funded by the GMU Institute for Digital Innovation (IDIA)
+  * Obstacle avoidance on the Unitree Go1 with YOLO, RealSense depth, and LiDAR; RL locomotion policies for stairs and uneven terrain in Isaac Gym
 
 Selected Publications
 ======
@@ -73,15 +79,21 @@ Selected Publications
 
 [Full publication list]({{ base_path }}/publications/)
 
+Honors
+======
+* **1st Place**, BARN Challenge simulation leaderboard (ADP)
+* **2nd Place**, ICRA 2025 BARN Challenge, simulation and physical phases (DDP, team lead)
+* **Full M.S. Scholarship**, George Mason University (2019 – 2021)
+
 Skills
 ======
 * **Programming:** C++, Python, Java
-* **AI & Robot Learning:** PyTorch, reinforcement learning (PPO, TD3), LLM/VLM fine-tuning, action-conditioned world models
+* **AI & Robot Learning:** PyTorch, DeepSpeed, RSL-RL, reinforcement learning (PPO, TD3), LLM/VLM fine-tuning, action-conditioned world models
 * **Robotics & Simulation:** ROS / ROS 2, MuJoCo, mjlab (MuJoCo Warp), Isaac Sim / Isaac Gym / Isaac Lab, Newton, Gazebo
 * **Systems & Infrastructure:** Linux (Ubuntu), Docker, Singularity/Apptainer, HPC (Slurm), Git
 
 Service & Leadership
 ======
-* **Reviewer** (2024 – 2026): IEEE ICRA, IEEE/RSJ IROS, IEEE RA-L, RSS (2026)
+* **Reviewer** (2024 – 2026): IEEE ICRA, IEEE/RSJ IROS, IEEE RA-L, IEEE T-ASE, RSS (2026)
 * **Team Lead:** GMU BARN Challenge 2025 Team ([challenge report](https://doi.org/10.1109/MRA.2025.3639795){:target="_blank"})
 * **Research Mentor:** mentored five students ([list]({{ base_path }}/mentor/))

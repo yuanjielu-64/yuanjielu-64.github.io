@@ -13,7 +13,7 @@ redirect_from:
 
 I am a Computer Science PhD candidate at George Mason University, advised by [Prof. Xuesu Xiao](https://people.cs.gmu.edu/~xiao/) in the [RobotiXX Lab](https://robotixx.cs.gmu.edu/) and affiliated with the [Center for Human-AI Innovation in Society](https://chais.gmu.edu/).
 
-My research bridges machine learning, robot dynamics, and motion planning for navigation and locomotion in extremely challenging environments (constrained, rough, unpredictable). I build navigation frameworks from scratch, with extensive hands-on sim-to-real deployment experience on legged, wheeled, and underwater robots. I am skilled in ensemble methods, imitation and reinforcement learning, and foundation models. I have independently proposed research directions, led cross-institution teams, and mentored multiple students, including PhD students.
+My research bridges robot learning, robot dynamics, and motion planning and control for navigation and locomotion in constrained, rough, and unpredictable environments. I build autonomous navigation systems from scratch for quadruped, humanoid, and wheeled robots, with hands-on sim-to-real deployment experience. I work with reinforcement learning, imitation learning, learned dynamics (world models), and multimodal foundation models (VLMs/VLAs). I have independently proposed research directions, led cross-institution teams, and mentored multiple students, including PhD students.
 
 **Job Market:** Graduating in Spring 2027. Open to full-time Research Scientist and Machine Learning Engineer roles in embodied/physical AI, robot learning, and foundation models.
 
